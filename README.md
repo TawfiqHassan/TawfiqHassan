@@ -37,21 +37,23 @@ Computer Science and Engineering graduate with professional experience in techno
 
 ## 🛠️ Technical Skills
 
-### Programming & Web Development
+<p align="left">
 
-`Python` `Django` `JavaScript` `HTML` `CSS`
+<img src="https://skillicons.dev/icons?i=python,django,js,html,css,tailwind,bootstrap,git,github,linux,vscode" />
 
-### Backend & Development
+</p>
 
-`REST API` `Authentication` `CRUD` `Database Integration` `Git` `GitHub`
+### 🤖 AI, Machine Learning & Research
 
-### AI & Research
+`Artificial Intelligence` • `Machine Learning` • `Deep Learning` • `Explainable AI (XAI)` • `Large Language Models (LLMs)` • `Computer Vision`
 
-`Machine Learning` `Deep Learning` `Explainable AI` `LLMs` `Computer Vision`
+### ⚙️ Development & Backend
 
-### Tools & Platforms
+`REST API` • `Authentication` • `CRUD` • `Database Integration` • `System Design` • `Testing & Debugging`
 
-`Linux` `Windows Server` `Tailwind CSS` `Bootstrap`
+### 🔧 Additional Technologies
+
+`Windows Server 2019` • `AI-Assisted Development` • `Prompt Engineering`
 
 ---
 
@@ -61,6 +63,8 @@ Computer Science and Engineering graduate with professional experience in techno
 **AI-Enabled Sales Management Platform**
 
 A modular sales management platform built using Django and Django REST Framework, featuring order management, invoicing, dashboards, REST APIs, and AI-powered insights.
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-SalesBridge-success?style=for-the-badge&logo=django)](https://tawfiq2026.pythonanywhere.com/)
 
 ### 🛒 E-Commerce Platform
 **Django | AI-Assisted Development**
